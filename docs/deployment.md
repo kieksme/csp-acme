@@ -90,3 +90,7 @@ API-MCP, Konfiguration und Abnahme: [MCP](mcp.md).
 Die erzeugte `robots.txt` muss unter **`https://<domain>/robots.txt`** mit HTTP 200 und Textinhalt erreichbar sein. Bei Unterpfad-Hosting (etwa GitHub Pages) muss der Betreiber dieselbe Datei zusätzlich im Domain-Root veröffentlichen; eine Datei nur im Projekt-Unterpfad reicht nicht. GitHub Pages verarbeitet `_headers` nicht. Andere Hosts müssen `X-Robots-Tag: noindex, nofollow` über ihre Header-Konfiguration setzen, wenn sie `_headers` nicht unterstützen.
 
 Dies ist Suchmaschinensteuerung, keine Zugriffssperre. `Disallow: /` kann das Lesen von `noindex` verhindern; bestehende Suchtreffer verschwinden dadurch nicht garantiert. Live-Abnahme: initiales HTML, Root-robots.txt, HTTP-Status und ggf. Header separat prüfen.
+
+## Separates Telegram-Profil
+
+`pnpm check:telegram` validiert und baut das vorbereitete `portal.telegram.json` mit einer eigenen API-Origin als Platzhalter. `pnpm start:telegram` wählt diese Konfiguration ausdrücklich. Das Profil benötigt eigene Runtime-Secrets und eine vom Slack-Bestand getrennte PostgreSQL-Datenbank. Der bestehende Workflow veröffentlicht weiterhin Slack; Telegram wird erst nach gesonderter Einrichtung und Live-Abnahme deployt. [Telegram-Anleitung](telegram-support.md).

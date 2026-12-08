@@ -9,7 +9,7 @@
     "start": "csp start",
     "start:api": "csp start",
     "build:demo": "csp build --config portal.demo.json --production && node scripts/search-policy.mjs",
-    "check": "pnpm test:mcp && node --test scripts/tests/build-api-image.test.mjs && csp validate && csp validate --config portal.demo.json --production && csp build && node scripts/search-policy.mjs && csp build --config portal.demo.json --production && node scripts/search-policy.mjs && csp validate --config portal.hosted.json --production && csp build --config portal.hosted.json --production && node scripts/search-policy.mjs && csp validate --config portal.support-demo.json && csp build --config portal.support-demo.json && node scripts/search-policy.mjs && csp validate --config portal.support.json --production && csp build --config portal.support.json --production && node scripts/search-policy.mjs && pnpm check:datadog && pnpm check:datadog-live",
+    "check": "pnpm test:mcp && node --test scripts/tests/build-api-image.test.mjs && csp validate && csp validate --config portal.demo.json --production && csp build && node scripts/search-policy.mjs && csp build --config portal.demo.json --production && node scripts/search-policy.mjs && csp validate --config portal.hosted.json --production && csp build --config portal.hosted.json --production && node scripts/search-policy.mjs && csp validate --config portal.support-demo.json && csp build --config portal.support-demo.json && node scripts/search-policy.mjs && csp validate --config portal.support.json --production && csp build --config portal.support.json --production && node scripts/search-policy.mjs && pnpm check:datadog && pnpm check:datadog-live && pnpm check:telegram",
     "dev:ollama": "CSP_DEMO=true CSP_CHAT_DEMO=false CSP_CHAT_PROVIDER=ollama CSP_ALLOWED_ORIGINS=http://127.0.0.1:5173,http://localhost:5173 csp dev",
     "build:hosted": "csp build --config portal.hosted.json --production && node scripts/search-policy.mjs",
     "dev:support": "CSP_DEMO=true CSP_CHAT_DEMO=true CSP_SLACK_DEMO=true CSP_SLACK_ENABLED=false CSP_ALLOWED_ORIGINS=http://127.0.0.1:5173,http://localhost:5173 csp dev --config portal.support-demo.json",
@@ -22,7 +22,11 @@
     "check:datadog": "node scripts/datadog-demo.mjs check",
     "check:datadog-live": "csp validate --config portal.datadog-live.json && csp build --config portal.datadog-live.json && node scripts/search-policy.mjs && csp validate --config portal.datadog-hosted.json && pnpm build:datadog-hosted",
     "build:datadog-hosted": "csp build --config portal.datadog-hosted.json && node scripts/search-policy.mjs",
-    "test:mcp": "node --test scripts/tests/mcp.test.mjs"
+    "test:mcp": "node --test scripts/tests/mcp.test.mjs",
+    "validate:telegram": "csp validate --config portal.telegram.json --production",
+    "build:telegram": "csp build --config portal.telegram.json --production && node scripts/search-policy.mjs",
+    "start:telegram": "csp start --config portal.telegram.json",
+    "check:telegram": "pnpm validate:telegram && pnpm build:telegram"
   },
   "dependencies": {
     "@kieksme/csp-core": "0.15.1",
@@ -35,7 +39,8 @@
     "@kieksme/csp-plugin-slack": "0.15.1",
     "@kieksme/csp-plugin-datadog": "0.15.1",
     "@kieksme/csp-plugin-swetrix": "0.15.1",
-    "@modelcontextprotocol/sdk": "1.32.1"
+    "@modelcontextprotocol/sdk": "1.32.1",
+    "@kieksme/csp-plugin-telegram": "0.15.1"
   },
   "devDependencies": {
     "@kieksme/csp-cli": "0.15.1"
@@ -56,7 +61,8 @@
     "portal.support-demo.json",
     "portal.support.json",
     "portal.datadog-live.json",
-    "portal.datadog-hosted.json"
+    "portal.datadog-hosted.json",
+    "portal.telegram.json"
   ],
   "version": "1.2.0",
   "csp": {

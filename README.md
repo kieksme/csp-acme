@@ -53,6 +53,10 @@ Das veröffentlichte Frontend verwendet `portal.support.json` für die separate 
 
 Das separate Slack-Plugin ist installiert. `pnpm dev:support` startet die lokale Übernahme-Demo ohne Slack-Zugriff. Acme bleibt eine offene Webseite ohne Login. Besucher erhalten automatisch eine eigene Chat-Sitzung. Die App „Support“ ist im privaten Slack-Channel „acme-support“ installiert; die Weiterleitung, Übernahme und Supportantwort wurden am 11.10.2026 live geprüft. [Acme-Einrichtung und Abnahme](docs/slack-support.md).
 
+## Optionales Telegram-Profil
+
+`portal.telegram.json` und `pnpm check:telegram` bereiten eine getrennte anonyme Supportinstanz mit `@kieksme/csp-plugin-telegram@0.15.1` vor. Bot, eigene Datenbank, API-Origin und Live-Abnahme stehen noch aus; das veröffentlichte Slack-Profil bleibt ausgewählt. [Einrichtung, Runtime und Abnahme](docs/telegram-support.md).
+
 ## Chat und persönliche Unterstützung
 
 Der Service-Chat zeigt Status und Absender deutlich: eigene Nachrichten rechts, Antworten von Assistent und Support links. Eingabe, Senden, Tastenkürzel und Diktieren bilden einen gemeinsamen Bereich. Die Darstellung übernimmt Acmes Farben, unterstützt das dunkle Design und bleibt auf dem Handy bedienbar. Der Verlauf lässt sich auch per Tastatur scrollen.
