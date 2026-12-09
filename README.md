@@ -80,3 +80,7 @@ Die API unterstützt MCP über Streamable HTTP. [Verbindung, Tools und Betrieb](
 ## Suchmaschinen
 
 Alle Portal-Builds setzen im initialen HTML `robots: noindex, nofollow`, erzeugen `robots.txt` mit `User-agent: *` und `Disallow: /` sowie `_headers` mit `X-Robots-Tag`. Details und Hosting-Grenzen: [Deployment](docs/deployment.md#suchmaschinensteuerung).
+
+## Lizenz
+
+Dieses Repository steht unter der [GNU General Public License v3.0](LICENSE) (`GPL-3.0-only`), wie das Produkt [kieksme/csp](https://github.com/kieksme/csp). Drittlizenzen (z. B. Schriften) behalten ihre eigenen Bedingungen, siehe `docs/licenses/` bzw. die jeweiligen Dateien in `public/`. Marken, Logos und Kundeninhalte sind davon nicht erfasst.
