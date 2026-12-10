@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme-banner-dark.svg">
+  <img src="assets/readme-banner-light.svg" alt="Acme Service Portal: Support, Bereitschaften, Störungen und Status" width="100%">
+</picture>
+
 # Acme Service Portal
 
 Das Serviceportal für Acme bündelt Supportkontakte, Bereitschaften, Störungsmeldungen, Systemstatus und Hilfethemen.
