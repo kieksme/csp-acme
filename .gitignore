@@ -10,3 +10,4 @@ dist-api/
 !.env.hosted.example
 !.env.slack.example
 !.env.datadog.example
+!.env.telegram.example
