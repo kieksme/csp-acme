@@ -43,7 +43,6 @@ for (const profile of profiles)
         CSP_TEAMS_DEMO: support ? "true" : "false",
         CSP_SLACK_DEMO: support ? "true" : "false",
         CSP_TELEGRAM_DEMO: support ? "true" : "false",
-        CSP_MCP_ENABLED: "true",
         CSP_MCP_TOKEN: token,
       },
       fetch: async () => {

@@ -33,21 +33,22 @@
     "format": "prettier --write release-please-config.json .release-please-manifest.json .github/workflows/release.yml .github/workflows/pr-title.yml tests/release-please.test.mjs"
   },
   "dependencies": {
-    "@kieksme/csp-core": "1.7.0",
-    "@kieksme/csp-plugin-contact": "1.7.0",
-    "@kieksme/csp-plugin-content": "1.7.0",
-    "@kieksme/csp-plugin-chat": "1.7.0",
-    "@kieksme/csp-sdk": "1.7.0",
-    "@kieksme/csp-plugin-signl4": "1.7.0",
-    "@kieksme/csp-plugin-kuma": "1.7.0",
-    "@kieksme/csp-plugin-slack": "1.7.0",
-    "@kieksme/csp-plugin-datadog": "1.7.0",
-    "@kieksme/csp-plugin-swetrix": "1.7.0",
+    "@kieksme/csp-core": "2.0.1",
+    "@kieksme/csp-plugin-contact": "2.0.1",
+    "@kieksme/csp-plugin-content": "2.0.1",
+    "@kieksme/csp-plugin-chat": "2.0.1",
+    "@kieksme/csp-sdk": "2.0.1",
+    "@kieksme/csp-plugin-signl4": "2.0.1",
+    "@kieksme/csp-plugin-kuma": "2.0.1",
+    "@kieksme/csp-plugin-slack": "2.0.1",
+    "@kieksme/csp-plugin-datadog": "2.0.1",
+    "@kieksme/csp-plugin-swetrix": "2.0.1",
     "@modelcontextprotocol/sdk": "1.32.1",
-    "@kieksme/csp-plugin-telegram": "1.7.0"
+    "@kieksme/csp-plugin-telegram": "2.0.1",
+    "@kieksme/csp-plugin-mcp": "2.0.1"
   },
   "devDependencies": {
-    "@kieksme/csp-cli": "1.7.0",
+    "@kieksme/csp-cli": "2.0.1",
     "prettier": "3.9.10"
   },
   "engines": {

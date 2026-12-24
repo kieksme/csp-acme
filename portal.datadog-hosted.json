@@ -28,7 +28,11 @@
     "staticDemo": false
   },
   "contentFile": "content.json",
-  "plugins": ["@kieksme/csp-plugin-datadog", "@kieksme/csp-plugin-swetrix"],
+  "plugins": [
+    "@kieksme/csp-plugin-datadog",
+    "@kieksme/csp-plugin-swetrix",
+    "@kieksme/csp-plugin-mcp"
+  ],
   "avatarsFile": "avatars.json",
   "analytics": {
     "swetrix": {
