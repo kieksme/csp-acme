@@ -88,7 +88,7 @@ async function setup() {
     join(work, "pnpm-workspace.yaml"),
     JSON.stringify(
       {
-        allowBuilds: { esbuild: true, sharp: false },
+        allowBuilds: { esbuild: true, protobufjs: false, sharp: false },
         minimumReleaseAgeExclude: Object.entries({
           ...dependencies,
           ...devDependencies,

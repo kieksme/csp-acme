@@ -6,6 +6,6 @@ Dies sind Zieladressen nach Bereitstellung, keine bestätigten Live-Endpunkte. E
 
 Alle eingecheckten Profile werden mit `pnpm test:mcp` gegen die tatsächlich installierten Core-Patches und synthetische Provider geprüft. `pnpm check` führt diesen Test ebenfalls aus.
 
-API-Runtime: `CSP_MCP_ENABLED=true` registriert `/mcp`; Standard `false`, ausschließlich `true` oder `false` zulässig. Optional `CSP_MCP_TOKEN` als Secret mit mindestens 32 Zeichen setzen. Ohne Token sind nur öffentliche Plugin-Daten lesbar. Beide Optionen gelten zur Runtime, nicht beim Frontend-Build. Nach Konfigurationsänderung die API neu starten. Der Core-Backport wird durch `pnpm install --frozen-lockfile` angewendet und muss auch im API-Image enthalten sein. Statische Webseiten besitzen keinen MCP-Server.
+API-Runtime: `CSP_MCP_ENABLED=true` registriert `/mcp`; Standard `false`, ausschließlich `true` oder `false` zulässig. Optional `CSP_MCP_TOKEN` als Secret mit mindestens 32 Zeichen setzen. Ohne Token sind nur öffentliche Plugin-Daten lesbar. Beide Optionen gelten zur Runtime, nicht beim Frontend-Build. Nach Konfigurationsänderung die API neu starten. MCP ist seit CSP 1.7.0 Teil des Cores; ein Backport-Patch ist nicht mehr nötig. Statische Webseiten besitzen keinen MCP-Server.
 
 Die Backend-Änderung bereitet die Funktion vor; tatsächliche Verfügbarkeit muss nach Image-Rollout und Runtime-Konfiguration abgenommen werden.
