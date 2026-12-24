@@ -35,7 +35,8 @@
     "@kieksme/csp-plugin-content",
     "@kieksme/csp-plugin-chat",
     "@kieksme/csp-plugin-slack",
-    "@kieksme/csp-plugin-swetrix"
+    "@kieksme/csp-plugin-swetrix",
+    "@kieksme/csp-plugin-mcp"
   ],
   "avatarsFile": "avatars.json",
   "analytics": {

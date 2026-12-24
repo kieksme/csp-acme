@@ -3,17 +3,19 @@ allowBuilds:
   protobufjs: false
   sharp: false
 minimumReleaseAgeExclude:
-  - "@kieksme/csp-core@1.7.0"
-  - "@kieksme/csp-plugin-contact@1.7.0"
-  - "@kieksme/csp-plugin-content@1.7.0"
-  - "@kieksme/csp-plugin-chat@1.7.0"
-  - "@kieksme/csp-sdk@1.7.0"
-  - "@kieksme/csp-plugin-signl4@1.7.0"
-  - "@kieksme/csp-plugin-kuma@1.7.0"
-  - "@kieksme/csp-cli@1.7.0"
-  - "@kieksme/csp-plugin-slack@1.7.0"
-  - "@kieksme/csp-plugin-datadog@1.7.0"
-  - "@kieksme/csp-plugin-swetrix@1.7.0"
-  - "@kieksme/csp-plugin-telegram@1.7.0"
+  - "@kieksme/csp-core@2.0.1"
+  - "@kieksme/csp-plugin-contact@2.0.1"
+  - "@kieksme/csp-plugin-content@2.0.1"
+  - "@kieksme/csp-plugin-chat@2.0.1"
+  - "@kieksme/csp-sdk@2.0.1"
+  - "@kieksme/csp-support@2.0.1"
+  - "@kieksme/csp-plugin-mcp@2.0.1"
+  - "@kieksme/csp-plugin-signl4@2.0.1"
+  - "@kieksme/csp-plugin-kuma@2.0.1"
+  - "@kieksme/csp-cli@2.0.1"
+  - "@kieksme/csp-plugin-slack@2.0.1"
+  - "@kieksme/csp-plugin-datadog@2.0.1"
+  - "@kieksme/csp-plugin-swetrix@2.0.1"
+  - "@kieksme/csp-plugin-telegram@2.0.1"
 patchedDependencies:
-  "@kieksme/csp-cli@1.7.0": patches/@kieksme__csp-cli@1.7.0.patch
+  "@kieksme/csp-cli@2.0.1": patches/@kieksme__csp-cli@2.0.1.patch

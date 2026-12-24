@@ -2,7 +2,7 @@
 
 Stand 08.12.2026: **vorbereitet, nicht aktiviert und nicht live abgenommen**. Das veröffentlichte Acme-Portal und der bestehende Deployment-Workflow verwenden weiterhin `portal.support.json` und Slack. Dieses Profil wechselt keinen Live-Transport. Ein echter Support-Bot und eine private Telegram-Forumgruppe sind noch nicht nachgewiesen ([CSP #42](https://github.com/kieksme/csp/issues/42)); die vollständige Abnahme bleibt Teil von [CSP #43](https://github.com/kieksme/csp/issues/43).
 
-`@kieksme/csp-plugin-telegram@1.7.0` ist wie die übrigen CSP-Pakete exakt auf die veröffentlichte npm-Version 1.7.0 gepinnt. `portal.telegram.json` lädt ausschließlich Telegram als Supporttransport und verwendet anonyme Besuchersitzungen. Acme bleibt eine offene Webseite ohne Entra-Login oder zusätzliche Azure-Datenbank. Die synthetische Bereitschaft ist kein echter Telegram-Supportkontakt.
+`@kieksme/csp-plugin-telegram@2.0.1` ist wie die übrigen CSP-Pakete exakt auf die veröffentlichte npm-Version 2.0.1 gepinnt. `portal.telegram.json` lädt ausschließlich Telegram als Supporttransport und verwendet anonyme Besuchersitzungen. Acme bleibt eine offene Webseite ohne Entra-Login oder zusätzliche Azure-Datenbank. Die synthetische Bereitschaft ist kein echter Telegram-Supportkontakt.
 
 ## Prüfen, bauen und starten
 

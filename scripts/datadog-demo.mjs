@@ -89,10 +89,14 @@ async function setup() {
     JSON.stringify(
       {
         allowBuilds: { esbuild: true, protobufjs: false, sharp: false },
-        minimumReleaseAgeExclude: Object.entries({
-          ...dependencies,
-          ...devDependencies,
-        }).map(([name, version]) => `${name}@${version}`),
+        minimumReleaseAgeExclude: [
+          ...Object.entries({
+            ...dependencies,
+            ...devDependencies,
+          }).map(([name, version]) => `${name}@${version}`),
+          // Transitive CSP package (since 2.0), released in lockstep with the core.
+          `@kieksme/csp-support@${dependencies["@kieksme/csp-core"]}`,
+        ],
       },
       null,
       2,

@@ -32,7 +32,8 @@
     "@kieksme/csp-plugin-contact",
     "@kieksme/csp-plugin-datadog",
     "@kieksme/csp-plugin-content",
-    "@kieksme/csp-plugin-swetrix"
+    "@kieksme/csp-plugin-swetrix",
+    "@kieksme/csp-plugin-mcp"
   ],
   "avatarsFile": "avatars.json",
   "analytics": {
