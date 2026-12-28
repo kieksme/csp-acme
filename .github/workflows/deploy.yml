@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   check:
-    runs-on: ubuntu-latest
+    runs-on: { group: homelab-public }
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
@@ -38,7 +38,7 @@ jobs:
           include-hidden-files: true
   portal:
     needs: check
-    runs-on: ubuntu-latest
+    runs-on: { group: homelab-public }
     timeout-minutes: 20
     permissions:
       contents: read
@@ -68,7 +68,7 @@ jobs:
           path: dist
   datadog:
     needs: check
-    runs-on: ubuntu-latest
+    runs-on: { group: homelab-public }
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
@@ -92,7 +92,7 @@ jobs:
   pages:
     needs: [check, portal, datadog]
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
+    runs-on: { group: homelab-public }
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -117,7 +117,7 @@ jobs:
   image:
     needs: portal
     if: github.event_name != 'pull_request'
-    runs-on: ubuntu-latest
+    runs-on: { group: homelab-public }
     permissions:
       packages: write
     steps:
@@ -148,7 +148,7 @@ jobs:
   datadog-image:
     needs: datadog
     if: github.event_name != 'pull_request'
-    runs-on: ubuntu-latest
+    runs-on: { group: homelab-public }
     permissions:
       packages: write
     steps:

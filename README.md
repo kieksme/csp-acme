@@ -93,3 +93,7 @@ Alle Portal-Builds setzen im initialen HTML `robots: noindex, nofollow`, erzeuge
 ## Lizenz
 
 Dieses Repository steht unter der [GNU General Public License v3.0](LICENSE) (`GPL-3.0-only`), wie das Produkt [kieksme/csp](https://github.com/kieksme/csp). Drittlizenzen (z. B. Schriften) behalten ihre eigenen Bedingungen, siehe `docs/licenses/` bzw. die jeweiligen Dateien in `public/`. Marken, Logos und Kundeninhalte sind davon nicht erfasst.
+
+## GitHub-Actions-Runner
+
+Die Workflows verwenden die Organisationsgruppe `homelab-public` für CI, Builds und Releases. Die Gruppe stellt den Homelab-Runner `runner-kieksme` bereit und ist auch für öffentliche Repositories vorgesehen. Bereits getrennte interne Deploy-Jobs bleiben auf `homelab-private`; öffentliche PR-Jobs werden dieser privaten Gruppe nicht zugeordnet. Ein verfügbarer Runner in der jeweiligen Gruppe ist Voraussetzung für die Ausführung.
